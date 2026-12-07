@@ -1,0 +1,24 @@
+# The local implementation notes contain details from a real export.
+/PLAN.md
+
+# Personal exports and generated data
+.garmin-*/
+[Dd][Ii]_*/
+*[Aa][Ll][Ll][Dd][Aa][Tt][Aa]*/
+*.[Zz][Ii][Pp]
+*.[Ff][Ii][Tt]
+*.[Jj][Ss][Oo][Nn]
+*.[Cc][Ss][Vv]
+*.[Tt][Ss][Vv]
+*.[Tt][Cc][Xx]
+*.[Gg][Pp][Xx]
+*.[Xx][Mm][Ll]
+*.[Xx][Ll][Ss]
+*.[Xx][Ll][Ss][XxMmBb]
+*.[Ss][Qq][Ll][Ii][Tt][Ee]*
+*.[Dd][Bb]
+
+# Local Python setup
+.venv/
+__pycache__/
+*.py[cod]
