@@ -16,28 +16,28 @@ XlsxWriter>=3.3,<3.4
 tzdata>=2025.2,<2027
 ~~~
 
-The setup commands install the exact versions tested for this project, listed in `constraints.txt`.
+The setup commands install the exact package versions used by the test workflow.
 
 ## Run on Windows
 
-From PowerShell, in the project folder, substitute the path to your Garmin export and use the local virtual environment.
-
-~~~powershell
-.\.venv\Scripts\python.exe -m garmin_health_export --input "C:\path\to\Garmin-export.zip" --output ".\garmin_health.xlsx"
-~~~
-
-To set up a fresh copy with Python 3.11 or newer, run these once from the project folder.
+From PowerShell, in the project folder, create a virtual environment and install the dependencies.
 
 ~~~powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r constraints.txt
+.\.venv\Scripts\python.exe -m pip install fitdecode==0.11.0 XlsxWriter==3.3.5 tzdata==2025.2
+~~~
+
+Substitute the path to your Garmin export and run the importer.
+
+~~~powershell
+.\.venv\Scripts\python.exe -m garmin_health_export --input "C:\path\to\Garmin-export.zip" --output ".\garmin_health.xlsx"
 ~~~
 
 ## Run on macOS or Linux
 
 ~~~bash
 python3 -m venv .venv
-.venv/bin/python -m pip install -r constraints.txt
+.venv/bin/python -m pip install fitdecode==0.11.0 XlsxWriter==3.3.5 tzdata==2025.2
 .venv/bin/python -m garmin_health_export --input "/path/to/Garmin-export" --output "./garmin_health.xlsx"
 ~~~
 
